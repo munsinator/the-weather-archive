@@ -1,0 +1,13 @@
+main { max-width: 900px; margin: 0 auto; padding: 2rem 1rem; font-family: system-ui, sans-serif; }
+.home { text-align: center; padding: 4rem 0; }
+.logo { font-size: 2.5rem; color: #1b4f72; margin: 0 0 1.5rem; }
+.logo.small { font-size: 1.5rem; }
+.search { display: flex; gap: .5rem; justify-content: center; }
+.search input { width: 60%; padding: .7rem 1rem; border: 1px solid #999; border-radius: 999px; }
+.search button { padding: .7rem 1.2rem; border: 0; border-radius: 999px; background: #1b4f72; color: #fff; cursor: pointer; }
+.city { border-top: 2px dashed #ccc; padding-top: 2rem; }
+.video, .plot { display: flex; align-items: center; justify-content: center; background: #eef2f5; border: 1px solid #ccd; border-radius: 8px; margin: 1rem 0; }
+.video { height: 280px; }
+.plot { height: 200px; }
+.controls { display: flex; gap: 2rem; flex-wrap: wrap; }
+.error { color: #b00020; margin-top: 1rem; }
