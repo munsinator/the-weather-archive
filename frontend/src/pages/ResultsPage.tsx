@@ -4,7 +4,7 @@ import "react-datepicker/dist/react-datepicker.css";
 import "../styles/datepicker.css"; 
 
 export default function ResultsPage({ topic }: { topic: string }) {
-  const [startDate, setStartDate] = useState(new Date(3, 1, 2026)); 
+  const [startDate] = useState(new Date()); 
   const message = `No data available`;
   
   return (
@@ -17,7 +17,7 @@ export default function ResultsPage({ topic }: { topic: string }) {
               <p className="flex text-left items-center mt-4 gap-3">
                 <label htmlFor="date">Date: </label>
                 <DatePicker id="date" selected={startDate} 
-                            //onChange={(date) => setStartDate(date)} 
+                            onChange={() => {}} 
                             className="w-full border border-gray-300 bg-white px-4 py-2 rounded-3xl"
                             calendarClassName="weather-calendar"
                             dateFormat="dd.MM.yyyy"/>
